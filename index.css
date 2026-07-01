@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+body {
+    font-family: "Montserrat", sans-serif;
+}
+
+.script-font {
+    font-family: "Marck Script", cursive;
+}
